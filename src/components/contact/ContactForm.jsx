@@ -2,7 +2,7 @@ import { AnimatePresence, motion } from 'framer-motion'
 import { CircleAlert, CircleCheck, LoaderCircle, RotateCcw, Send } from 'lucide-react'
 import { useEffect, useId, useRef, useState } from 'react'
 import { Link } from 'react-router-dom'
-import { BOARDS, COURSES, COURSE_CATEGORIES } from '../../data/courses'
+import { BOARDS, ENQUIRY_PROGRAMS } from '../../data/courses'
 import { fakeSubmit, validateEmail } from '../../hooks/useEmailForm'
 import { inputCls } from '../../lib/formStyles'
 import { DEMO_SECTION_ID, useDemo } from '../DemoContext'
@@ -44,9 +44,9 @@ export function ContactForm() {
   const [applied, setApplied] = useState(0)
   if (request.version !== applied) {
     setApplied(request.version)
-    const match = COURSES.find((c) => c.formSubject === request.prefill.subject)
+    const match = ENQUIRY_PROGRAMS.find((p) => p.formSubject === request.prefill.subject)
     setStatus('idle')
-    if (match) setV((x) => ({ ...x, category: match.category, course: match.id }))
+    if (match) setV((x) => ({ ...x, category: match.id, course: '' }))
   }
   useEffect(() => {
     if (!request.version) return
@@ -59,7 +59,7 @@ export function ContactForm() {
     setV((x) => ({ ...x, [k]: value, ...(k === 'category' && { course: '' }) }))
     if (errors[k]) setErrors((er) => ({ ...er, [k]: undefined }))
   }
-  const courses = COURSES.filter((c) => c.category === v.category)
+  const courses = ENQUIRY_PROGRAMS.find((p) => p.id === v.category)?.items ?? []
 
   const onSubmit = async (e) => {
     e.preventDefault()
@@ -88,7 +88,8 @@ export function ContactForm() {
     'aria-describedby': errors[k] ? `${uid}-${k}-error` : undefined,
     'aria-required': 'true',
   })
-  const courseName = COURSES.find((c) => c.id === v.course)?.title
+  const programTitle = ENQUIRY_PROGRAMS.find((p) => p.id === v.category)?.title
+  const courseName = v.course === programTitle ? v.course : `${v.course} (${programTitle})`
 
   return (
     <div
@@ -164,16 +165,16 @@ export function ContactForm() {
                   {GRADES.map((g) => <option key={g}>{g}</option>)}
                 </Select>
               </Field>
-              <Field id={`${uid}-category`} label={<>Course Category <span className="text-red-600">*</span></>} error={errors.category}>
+              <Field id={`${uid}-category`} label={<>Program <span className="text-red-600">*</span></>} error={errors.category}>
                 <Select {...a11y('category')} className={inputCls(errors.category)} value={v.category} onChange={set('category')}>
-                  <option value="">Select course category</option>
-                  {COURSE_CATEGORIES.map((c) => <option key={c.id} value={c.id}>{c.title}</option>)}
+                  <option value="">Select program</option>
+                  {ENQUIRY_PROGRAMS.map((p) => <option key={p.id} value={p.id}>{p.title}</option>)}
                 </Select>
               </Field>
               <Field id={`${uid}-course`} label={<>Subject / Course <span className="text-red-600">*</span></>} error={errors.course}>
                 <Select {...a11y('course')} className={`${inputCls(errors.course)} disabled:cursor-not-allowed disabled:bg-panel disabled:text-subtle`} value={v.course} onChange={set('course')} disabled={!v.category}>
                   <option value="">{v.category ? 'Select course' : 'Select category first'}</option>
-                  {courses.map((c) => <option key={c.id} value={c.id}>{c.title}</option>)}
+                  {courses.map((c) => <option key={c}>{c}</option>)}
                 </Select>
               </Field>
               <Field id={`${uid}-board`} label={<>Board <span className="text-red-600">*</span></>} error={errors.board} className="sm:col-span-2">

@@ -12,7 +12,7 @@ export const COUNTRY_PAGES = {
     text: 'Certified American curriculum tutors available across all US time zones (EST, CST, MST, PST). Personalized learning aligned with state standards. 95% success rate.',
     primaryCta: 'Book Free Trial Session',
     secondaryCta: 'View All Subjects',
-    curriculum: 'Common Core (USA)',
+    curriculum: 'Common Core',
     stats: [
       { value: 95, suffix: '%', label: 'Success Rate' },
       { text: '24/7', label: 'All US Timezones' },
@@ -90,7 +90,7 @@ export const COUNTRY_PAGES = {
     text: 'Certified Australian curriculum tutors. AEST/AWST time zones. 95% success rate.',
     primaryCta: 'Book Free Trial',
     secondaryCta: 'View Subjects',
-    curriculum: 'NAPLAN (Australia)',
+    curriculum: undefined, // NAPLAN isn't a booking-form option
     stats: [
       { value: 95, suffix: '%', label: 'Success' },
       { text: 'AEST', label: 'Timezone' },
@@ -137,7 +137,7 @@ export const COUNTRY_PAGES = {
     text: 'Cambridge & Edexcel specialists. British curriculum experts. GMT/BST timezone. 95% success rate.',
     primaryCta: 'Book Free Trial',
     secondaryCta: 'View Subjects',
-    curriculum: 'IGCSE / GCSE (UK)',
+    curriculum: 'IGCSE (UK)',
     stats: [
       { value: 95, suffix: '%', label: 'Success' },
       { text: 'GMT', label: 'Timezone' },

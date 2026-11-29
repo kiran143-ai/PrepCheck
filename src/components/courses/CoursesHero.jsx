@@ -2,6 +2,7 @@ import { motion, useReducedMotion } from 'framer-motion'
 import { ChartColumn, CirclePlay, GraduationCap, Headphones } from 'lucide-react'
 import { useDemo } from '../DemoContext'
 import { Button } from '../ui/Button'
+import { BOARDS, CATEGORY_COUNT } from '../../data/courses'
 import { img } from '../../data/images'
 import { PortraitVisual } from '../ui/PortraitVisual'
 
@@ -14,9 +15,9 @@ const BADGES = [
 ]
 
 const STATS = [
-  { value: '12+', label: 'Courses' },
-  { value: '6', label: 'Boards' },
-  { value: '1-on-1', label: 'Live tutoring' },
+  { value: String(CATEGORY_COUNT), label: 'Course Categories' },
+  { value: String(BOARDS.length), label: 'Boards Supported' },
+  { value: '1-on-1', label: 'Live Tutoring' },
 ]
 
 export function CoursesHero() {
@@ -63,8 +64,8 @@ export function CoursesHero() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7, ease: EASE, delay: 0.15 }}
           >
-            Discover a wide range of expert-led courses designed for academic excellence — from core subjects and board
-            exams to the SAT, reasoning and life skills.
+            Discover a wide range of expert-led courses designed for academic excellence — from SAT and AP test prep to
+            competitive exams, academic subjects, coding, and more.
           </motion.p>
           <motion.div
             className="mt-8 flex flex-wrap items-center justify-center gap-3 lg:justify-start"
@@ -73,7 +74,7 @@ export function CoursesHero() {
             transition={{ duration: 0.7, ease: EASE, delay: 0.25 }}
           >
             <Button arrow className="h-12 px-6 text-[15px]" onClick={browse}>
-              Browse Courses
+              Browse All Courses
             </Button>
             <Button variant="outline" className="h-12 px-6 text-[15px]" onClick={() => openDemo()}>
               <Headphones className="size-4" aria-hidden="true" /> Talk to an Expert

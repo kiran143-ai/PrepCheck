@@ -7,7 +7,7 @@ import { Counter } from '../ui/Counter'
 import { Reveal } from '../ui/Reveal'
 
 const EASE = [0.22, 1, 0.36, 1]
-const SAT_PREFILL = { subject: 'SAT Preparation', curriculum: 'SAT (College Board)' }
+const SAT_PREFILL = { subject: 'SAT Preparation' }
 
 const cardBase =
   'rounded-[18px] border border-white bg-white/95 shadow-[0_24px_60px_-20px_rgb(40_60_160_/_0.22)] backdrop-blur transition-all duration-300 hover:-translate-y-1.5 hover:shadow-[0_30px_70px_-20px_rgb(40_60_160_/_0.32)]'

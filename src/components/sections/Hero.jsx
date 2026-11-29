@@ -167,7 +167,7 @@ export function Hero() {
       <Decorations reduce={reduce} />
       <div className="container-site relative text-center">
         <h1 className="heading-xl mx-auto pt-10 text-[clamp(2.25rem,6vw,3.8rem)] text-ink sm:pt-[63px]">
-          <GhostType lines={TITLE_LINES} rejectAt={23} rejectText="Every Subject" suggestAt={27} startDelay={450} />
+          <GhostType lines={TITLE_LINES} suggestAt={27} startDelay={450} />
         </h1>
         <motion.p
           className="mx-auto mt-4 max-w-[580px] text-[16px] leading-[26px]  text-muted sm:text-[17px]"

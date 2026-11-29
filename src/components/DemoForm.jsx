@@ -2,7 +2,7 @@ import { AnimatePresence, motion } from 'framer-motion'
 import { CircleCheck, LoaderCircle, RotateCcw } from 'lucide-react'
 import { useEffect, useId, useRef, useState } from 'react'
 import { Link } from 'react-router-dom'
-import { SUBJECTS } from '../data/content'
+import { CURRICULA, SUBJECT_GROUPS, SUBJECT_OTHER } from '../data/courses'
 import { fakeSubmit, validateEmail } from '../hooks/useEmailForm'
 import { useDemo } from './DemoContext'
 import { Button } from './ui/Button'
@@ -11,26 +11,6 @@ import { LogoMark } from './ui/Logo'
 import { inputCls } from '../lib/formStyles'
 
 const GRADES = ['Grade 1–3', 'Grade 4–6', 'Grade 7–8', 'Grade 9–10', 'Grade 11–12']
-const SUBJECT_OPTIONS = [
-  ...SUBJECTS.map((s) => s.name),
-  'SAT Preparation',
-  'Board Exam Preparation',
-  'Mental Ability & Reasoning',
-  'Study Skills',
-  'Tutor Training',
-  'Not sure yet',
-]
-const CURRICULA = [
-  'NCERT / CBSE',
-  'ICSE',
-  'State Board',
-  'IB',
-  'IGCSE / GCSE (UK)',
-  'Common Core (USA)',
-  'NAPLAN (Australia)',
-  'SAT (College Board)',
-  'Other',
-]
 const PHONE_RE = /^\+?[\d\s()-]{7,20}$/
 const EMPTY = { name: '', email: '', phone: '', grade: '', subject: '', curriculum: '' }
 
@@ -184,7 +164,12 @@ export function DemoForm() {
               <Field id={`${uid}-subject`} label="Subject" error={errors.subject}>
                 <Select {...a11y('subject')} className={inputCls(errors.subject, highlight.includes('subject'))} value={values.subject} onChange={set('subject')}>
                   <option value="">Select subject</option>
-                  {SUBJECT_OPTIONS.map((s) => <option key={s}>{s}</option>)}
+                  {SUBJECT_GROUPS.map((g) => (
+                    <optgroup key={g.label} label={g.label}>
+                      {g.options.map((o) => <option key={o}>{o}</option>)}
+                    </optgroup>
+                  ))}
+                  <option>{SUBJECT_OTHER}</option>
                 </Select>
               </Field>
               <Field id={`${uid}-curriculum`} label="Curriculum" optional className="sm:col-span-2">

@@ -1,6 +1,8 @@
+import { ArrowRight } from 'lucide-react'
+import { Link } from 'react-router-dom'
 import { SUBJECTS } from '../../data/content'
 import { useDemo } from '../DemoContext'
-import { RevealGroup, RevealItem } from '../ui/Reveal'
+import { Reveal, RevealGroup, RevealItem } from '../ui/Reveal'
 import { SectionHeading } from '../ui/SectionHeading'
 
 export function SubjectsSection() {
@@ -10,14 +12,14 @@ export function SubjectsSection() {
       <SectionHeading
         id="subjects-title"
         title="Get Help with All Your School Subjects"
-        subtitle="Expert tutors for every core subject, from foundational concepts to board-exam preparation."
+        subtitle="Expert tutors for core subjects, coding and languages — plus SAT and AP test prep."
       />
       <RevealGroup as="ul" className="mt-10 grid grid-cols-2 gap-x-3 gap-y-5 sm:gap-x-5 md:grid-cols-4" stagger={0.06}>
         {SUBJECTS.map((s) => (
           <RevealItem as="li" key={s.name}>
             <button
               type="button"
-              onClick={() => openDemo({ subject: s.name })}
+              onClick={() => openDemo({ subject: s.formSubject })}
               className="group block w-full rounded-2xl text-left"
               aria-label={`${s.name}: ${s.text} Book a ${s.name} demo`}
             >
@@ -38,6 +40,15 @@ export function SubjectsSection() {
           </RevealItem>
         ))}
       </RevealGroup>
+      <Reveal className="mt-10 text-center">
+        <Link
+          to="/courses"
+          className="group inline-flex h-12 items-center gap-2 rounded-full border-[1.5px] border-brand bg-white px-6 text-[15px] font-semibold text-brand transition-all duration-300 hover:-translate-y-0.5 hover:bg-brand-50"
+        >
+          View All Courses
+          <ArrowRight className="size-4 transition-transform duration-300 group-hover:translate-x-1" aria-hidden="true" />
+        </Link>
+      </Reveal>
     </section>
   )
 }

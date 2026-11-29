@@ -55,15 +55,16 @@ export const STATS = [
   { value: 4.9, decimals: 1, suffix: '/5', label: 'Satisfaction' },
 ]
 
+// Homepage subject cards. `formSubject` pre-fills the booking form (see SUBJECT_GROUPS in courses.js).
 export const SUBJECTS = [
-  { name: 'Physics', text: 'Concepts, numericals and practicals made simple.', src: img['subject-physics'] },
-  { name: 'Chemistry', text: 'Reactions, equations and lab skills, step by step.', src: img['subject-chemistry'] },
-  { name: 'Biology', text: 'From cells to ecosystems, with clear diagrams.', src: img['subject-biology'] },
-  { name: 'English', text: 'Reading, writing and essay skills that score.', src: img['subject-english'] },
-  { name: 'Computer Science', text: 'Coding, logic and theory for every syllabus.', src: img['subject-computer-science'] },
-  { name: 'Mathematics', text: 'Algebra to calculus, built on strong foundations.', src: img['subject-mathematics'] },
-  { name: 'History', text: 'Timelines, sources and exam-ready answers.', src: img['subject-history'] },
-  { name: 'Geography', text: 'Maps, case studies and fieldwork guidance.', src: img['subject-geography'] },
+  { name: 'Mathematics', text: 'Algebra, geometry and exam-ready problem solving.', src: img['subject-mathematics'], formSubject: 'Mathematics' },
+  { name: 'Physics', text: 'Concepts, numericals and practicals made simple.', src: img['subject-physics'], formSubject: 'Science' },
+  { name: 'Chemistry', text: 'Reactions, equations and lab skills, step by step.', src: img['subject-chemistry'], formSubject: 'Science' },
+  { name: 'Biology', text: 'From cells to ecosystems, with clear diagrams.', src: img['subject-biology'], formSubject: 'Science' },
+  { name: 'English', text: 'Reading, writing and essay skills that score.', src: img['subject-english'], formSubject: 'English' },
+  { name: 'Coding & AI', text: 'Python, web, apps and AI projects kids are proud of.', src: img['subject-computer-science'], formSubject: 'Coding' },
+  { name: 'SAT & AP Prep', text: 'Score-boosting strategy and full-length mock tests.', src: img['session-3'], formSubject: 'SAT Preparation' },
+  { name: 'Languages', text: 'Hindi, Spanish, French and German, taught live one-on-one.', src: img['subject-history'], formSubject: 'Creative & Language Programs' },
 ]
 
 export const TUTORS = [
@@ -128,7 +129,7 @@ export const FAQS = [
   },
   {
     q: 'What subjects and grade levels do you cover?',
-    a: 'We cover Physics, Chemistry, Biology, English, Computer Science, Mathematics, History and Geography from primary school through to board-exam preparation.',
+    a: 'We cover Maths, Science (Physics, Chemistry, Biology) and English from Grade 1, plus coding, AI, languages, competitive exams like AMC and Math Kangaroo, and SAT and AP test prep.',
   },
   {
     q: 'How flexible is the scheduling?',

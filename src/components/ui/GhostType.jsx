@@ -4,38 +4,17 @@ import { useEffect, useMemo, useState } from 'react'
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms))
 const jitter = (min, max) => min + Math.random() * (max - min)
 
-/** Small keyboard hint that floats above the caret ("Esc" / "Tab"). */
-function KeyHint({ k, label }) {
-  return (
-    <motion.span
-      initial={{ opacity: 0, y: 6, scale: 0.9 }}
-      animate={{ opacity: 1, y: 0, scale: 1 }}
-      exit={{ opacity: 0, y: -4, scale: 0.9 }}
-      transition={{ duration: 0.25 }}
-      className="pointer-events-none absolute bottom-[calc(100%+0.1em)] left-0 z-10 hidden items-center sm:inline-flex gap-1.5 rounded-full border border-line bg-white py-1 pr-2.5 pl-1 text-[12px] font-medium tracking-normal whitespace-nowrap text-muted shadow-[0_6px_16px_-6px_rgb(20_26_60_/_0.25)]"
-    >
-      <kbd className="rounded-md border border-line bg-panel px-1.5 py-px font-sans text-[11px] font-bold text-ink shadow-[inset_0_-1px_0_rgb(0_0_0_/_0.08)]">
-        {k}
-      </kbd>
-      {label}
-    </motion.span>
-  )
-}
-
 /**
  * GhostType — a headline that writes itself with AI-style ghost completions.
  *
- * Timeline: types up to `rejectAt`, floats a faded suggestion (`rejectText`) that is
- * dismissed, keeps typing to `suggestAt`, then offers the rest of the headline as a
- * ghost completion which is "accepted" with an ink sweep.
+ * Timeline: types the opening up to `suggestAt`, shows the rest of the headline as a
+ * faded "ghost" completion, then inks it in with a left-to-right sweep.
  *
  * The final text is always laid out (untyped glyphs are transparent), so the
  * animation never reflows the page. Screen readers get the plain text.
  */
 export function GhostType({
   lines,
-  rejectAt,
-  rejectText,
   suggestAt,
   startDelay = 350,
   typeSpeed = [38, 72],
@@ -60,8 +39,6 @@ export function GhostType({
 
   const [typed, setTyped] = useState(reduce ? total : 0)
   const [ghostEnd, setGhostEnd] = useState(0)
-  const [reject, setReject] = useState(null) // { text, leaving }
-  const [hint, setHint] = useState(null) // 'esc' | 'tab'
   const [accepting, setAccepting] = useState(false)
   const [caret, setCaret] = useState(!reduce)
 
@@ -69,39 +46,20 @@ export function GhostType({
     if (reduce) return
     let cancelled = false
     const run = async () => {
-      const typeTo = async (end) => {
-        for (let n = typed; n < end; n++) {
-          if (cancelled) return
-          setTyped(n + 1)
-          await sleep(jitter(...typeSpeed))
-        }
-      }
       await sleep(startDelay)
-      // 1. type the opening, 2. a suggestion appears and is dismissed
-      await typeTo(rejectAt)
-      if (cancelled) return
-      await sleep(180)
-      setReject({ text: rejectText, leaving: false })
-      setHint('esc')
-      await sleep(1050)
-      if (cancelled) return
-      setReject({ text: rejectText, leaving: true })
-      setHint(null)
-      await sleep(380)
-      setReject(null)
-      // 3. keep typing, 4. offer the rest of the headline as a ghost completion
-      for (let n = rejectAt; n < suggestAt; n++) {
+      // 1. type the opening
+      for (let n = 0; n < suggestAt; n++) {
         if (cancelled) return
         setTyped(n + 1)
         await sleep(jitter(...typeSpeed))
       }
+      // 2. the rest of the headline appears as a faded ghost completion
       await sleep(160)
-      setGhostEnd(total)
-      setHint('tab')
-      await sleep(1150)
       if (cancelled) return
-      // 5. accept: ink sweeps across the ghost text
-      setHint(null)
+      setGhostEnd(total)
+      await sleep(900)
+      if (cancelled) return
+      // 3. ink sweeps across the ghost text
       setAccepting(true)
       setTyped(total)
       await sleep((total - suggestAt) * 14 + 1800)
@@ -135,23 +93,6 @@ export function GhostType({
             transition={{ duration: 1, repeat: Infinity, times: [0, 0.5, 0.5, 1] }}
           />
         )}
-      </AnimatePresence>
-      <AnimatePresence>
-        {reject && (
-          <motion.span
-            key="reject"
-            className="absolute top-[-0.18em] left-[0.08em] whitespace-nowrap text-ink/22"
-            initial={{ opacity: 0, filter: 'blur(6px)' }}
-            animate={reject.leaving ? { opacity: 0, filter: 'blur(8px)', x: 12 } : { opacity: 1, filter: 'blur(0px)', x: 0 }}
-            transition={{ duration: 0.35 }}
-          >
-            {reject.text}
-          </motion.span>
-        )}
-      </AnimatePresence>
-      <AnimatePresence>
-        {hint === 'esc' && <KeyHint key="esc" k="Esc" label="dismiss" />}
-        {hint === 'tab' && <KeyHint key="tab" k="Tab ⇥" label="accept" />}
       </AnimatePresence>
     </span>
   )
