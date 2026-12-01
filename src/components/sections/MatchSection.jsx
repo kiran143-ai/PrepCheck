@@ -14,8 +14,8 @@ export function MatchSection() {
         <div>
           <div className="group overflow-hidden rounded-2xl">
             <motion.img
-              src={img['match-school']}
-              alt="Red-brick school building with a clock tower and green lawn"
+              src={img['match-tutor']}
+              alt="Tutor kneeling with a small group of children during an outdoor learning session"
               width={488}
               height={305}
               loading="lazy"
