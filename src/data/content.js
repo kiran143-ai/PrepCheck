@@ -58,9 +58,7 @@ export const STATS = [
 // Homepage subject cards. `formSubject` pre-fills the booking form (see SUBJECT_GROUPS in courses.js).
 export const SUBJECTS = [
   { name: 'Mathematics', text: 'Algebra, geometry and exam-ready problem solving.', src: img['subject-mathematics'], formSubject: 'Mathematics' },
-  { name: 'Physics', text: 'Concepts, numericals and practicals made simple.', src: img['subject-physics'], formSubject: 'Science' },
-  { name: 'Chemistry', text: 'Reactions, equations and lab skills, step by step.', src: img['subject-chemistry'], formSubject: 'Science' },
-  { name: 'Biology', text: 'From cells to ecosystems, with clear diagrams.', src: img['subject-biology'], formSubject: 'Science' },
+  { name: 'Science', text: 'Physics, Chemistry and Biology — concepts, numericals and lab skills made simple.', src: img['subject-chemistry'], formSubject: 'Science' },
   { name: 'English', text: 'Reading, writing and essay skills that score.', src: img['subject-english'], formSubject: 'English' },
   { name: 'Coding & AI', text: 'Python, web, apps and AI projects kids are proud of.', src: img['subject-computer-science'], formSubject: 'Coding' },
   { name: 'SAT & AP Prep', text: 'Score-boosting strategy and full-length mock tests.', src: img['session-3'], formSubject: 'SAT Preparation' },
@@ -167,15 +165,7 @@ export const COUNTRIES = [
     id: 'usa',
   },
   {
-    tag: 'NAPLAN',
-    title: 'Australia Tutoring',
-    text: 'Targeted NAPLAN preparation and curriculum support for primary and secondary students.',
-    src: img['country-aus'],
-    alt: 'Teacher pointing to a world map with students around a globe',
-    id: 'australia',
-  },
-  {
-    tag: 'IGCSE',
+    tag: 'GCSE / IGCSE',
     title: 'UK Tutoring',
     text: 'IGCSE and GCSE exam preparation with tutors who know the mark schemes inside out.',
     src: img['country-uk'],
@@ -186,11 +176,9 @@ export const COUNTRIES = [
 
 export const FOOTER_COUNTRY_LINKS = [
   { label: 'USA Tutoring', href: '/tutoring/usa' },
-  { label: 'Australia Tutoring', href: '/tutoring/australia' },
   { label: 'UK Tutoring', href: '/tutoring/uk' },
-  { label: 'Common Core', href: '/tutoring/usa#curriculum' },
-  { label: 'NAPLAN', href: '/tutoring/australia#curriculum' },
-  { label: 'IGCSE', href: '/tutoring/uk#curriculum' },
+  { label: 'Common Core (USA)', href: '/tutoring/usa#curriculum' },
+  { label: 'GCSE / IGCSE (UK)', href: '/tutoring/uk#curriculum' },
 ]
 
 export const CONTACT = {

@@ -2,7 +2,7 @@ import { AnimatePresence, motion } from 'framer-motion'
 import { CircleAlert, CircleCheck, LoaderCircle, RotateCcw, Send } from 'lucide-react'
 import { useEffect, useId, useRef, useState } from 'react'
 import { Link } from 'react-router-dom'
-import { BOARDS, ENQUIRY_PROGRAMS } from '../../data/courses'
+import { CURRICULA, ENQUIRY_PROGRAMS } from '../../data/courses'
 import { fakeSubmit, validateEmail } from '../../hooks/useEmailForm'
 import { inputCls } from '../../lib/formStyles'
 import { DEMO_SECTION_ID, useDemo } from '../DemoContext'
@@ -10,7 +10,7 @@ import { Button } from '../ui/Button'
 import { Field, Select } from '../ui/FormControls'
 
 const GRADES = ['Grade 1–3', 'Grade 4–6', 'Grade 7–8', 'Grade 9–10', 'Grade 11–12']
-const BOARD_OPTIONS = [...BOARDS.map((b) => b.title), 'Other']
+const BOARD_OPTIONS = [...CURRICULA, 'Other']
 const PHONE_RE = /^\+\d[\d\s()-]{6,18}$/
 const MAX_MSG = 600
 const EMPTY = { parent: '', phone: '', email: '', child: '', grade: '', category: '', course: '', board: '', message: '', consent: false }

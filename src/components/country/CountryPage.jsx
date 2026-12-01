@@ -280,7 +280,7 @@ function Why({ page, a }) {
   )
 }
 
-/** Links to the other two country pages. */
+/** Links to the other country pages. */
 function OtherCountries({ page }) {
   const others = COUNTRY_ORDER.filter((s) => s !== page.slug).map((s) => COUNTRY_PAGES[s])
   return (

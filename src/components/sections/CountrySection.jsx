@@ -10,9 +10,9 @@ export function CountrySection() {
       <SectionHeading
         id="country-title"
         title="Tutoring by Country"
-        subtitle="Curriculum-aligned support for families across the USA, Australia and the UK."
+        subtitle="Curriculum-aligned support for families across the USA and the UK."
       />
-      <RevealGroup as="ul" className="mt-10 grid gap-8 sm:grid-cols-2 md:grid-cols-3 md:gap-5 lg:gap-6" stagger={0.1}>
+      <RevealGroup as="ul" className="mx-auto mt-10 grid max-w-[880px] gap-8 sm:grid-cols-2 md:gap-6 lg:gap-8" stagger={0.1}>
         {COUNTRIES.map((c) => (
           <RevealItem as="li" key={c.id} id={`country-${c.id}`} className="group scroll-mt-28">
             <div className="relative overflow-hidden rounded-2xl">

@@ -79,7 +79,7 @@ export function CtaSection({
                 <span className="flex items-center gap-1 text-[13px] font-bold text-white">
                   <Star className="size-3.5 fill-[#fbbf24] text-[#fbbf24]" aria-hidden="true" /> 4.9/5 from 500+ parents
                 </span>
-                <span className="block text-[12px] text-white/70">Trusted across the USA, Australia, UK and UAE</span>
+                <span className="block text-[12px] text-white/70">Trusted across the USA, UK and UAE</span>
               </div>
             </div>
           </div>

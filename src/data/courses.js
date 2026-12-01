@@ -11,7 +11,13 @@ export const SUBJECT_GROUPS = [
 export const SUBJECT_OTHER = 'Not sure yet'
 
 // Curriculum dropdown in the booking form.
-export const CURRICULA = ['Common Core', 'ICSE', 'IB', 'IGCSE (UK)']
+export const CURRICULUM = {
+  US: 'Common Core State Standards (US)',
+  UK: 'GCSE / IGCSE (UK)',
+  IB: 'IB (International Baccalaureate)',
+  INDIA: 'ICSE / CBSE / NIOS (India)',
+}
+export const CURRICULA = [CURRICULUM.US, CURRICULUM.UK, CURRICULUM.IB, CURRICULUM.INDIA]
 
 // ------------------------------------------------------------------- programs
 export const SAT_PROGRAM = {
@@ -124,44 +130,46 @@ export const ENQUIRY_PROGRAMS = [
 // `curriculum` pre-fills the booking form (must be one of CURRICULA, or omitted).
 export const BOARDS = [
   {
-    title: 'Common Core',
+    title: 'Common Core (US)',
     icon: 'BookOpen',
-    text: 'Comprehensive learning resources aligned with Common Core standards.',
+    text: 'Learning aligned with the Common Core State Standards for Math and English Language Arts.',
     tags: ['K–12', 'Math', 'English', 'Science'],
-    curriculum: 'Common Core',
+    curriculum: CURRICULUM.US,
   },
   {
-    title: 'NCERT',
-    icon: 'FileText',
-    text: 'Subject-wise courses and practice content based on the NCERT curriculum.',
-    tags: ['Class 6–12', 'All Subjects'],
-  },
-  {
-    title: 'ICSE',
-    icon: 'GraduationCap',
-    text: 'In-depth and board-aligned preparation for ICSE students.',
-    tags: ['Class 6–10', 'All Subjects'],
-    curriculum: 'ICSE',
+    title: 'GCSE / IGCSE (UK)',
+    icon: 'ShieldCheck',
+    text: 'Structured courses and exam preparation for Cambridge and Edexcel GCSE and IGCSE.',
+    tags: ['GCSE', 'IGCSE', 'A Level'],
+    curriculum: CURRICULUM.UK,
   },
   {
     title: 'IB (International Baccalaureate)',
     icon: 'Globe',
     text: 'Concept-driven learning designed for the IB’s global curriculum.',
     tags: ['PYP', 'MYP', 'DP'],
-    curriculum: 'IB',
+    curriculum: CURRICULUM.IB,
   },
   {
-    title: 'Cambridge (IGCSE)',
-    icon: 'ShieldCheck',
-    text: 'Structured courses and exam preparation for Cambridge IGCSE.',
-    tags: ['IGCSE', 'O Level', 'A Level'],
-    curriculum: 'IGCSE (UK)',
+    title: 'ICSE (India)',
+    icon: 'GraduationCap',
+    text: 'In-depth and board-aligned preparation for ICSE students.',
+    tags: ['Class 6–10', 'All Subjects'],
+    curriculum: CURRICULUM.INDIA,
   },
   {
-    title: 'State Boards',
-    icon: 'Landmark',
-    text: 'Comprehensive subject coverage for various state board curricula across India.',
+    title: 'CBSE (India)',
+    icon: 'FileText',
+    text: 'Subject-wise courses and practice based on the CBSE / NCERT curriculum.',
     tags: ['Class 6–12', 'All Subjects'],
+    curriculum: CURRICULUM.INDIA,
+  },
+  {
+    title: 'NIOS (India)',
+    icon: 'Landmark',
+    text: 'Flexible, self-paced support for National Institute of Open Schooling learners.',
+    tags: ['Secondary', 'Senior Secondary'],
+    curriculum: CURRICULUM.INDIA,
   },
 ]
 

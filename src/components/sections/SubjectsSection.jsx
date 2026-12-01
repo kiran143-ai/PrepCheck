@@ -14,7 +14,7 @@ export function SubjectsSection() {
         title="Get Help with All Your School Subjects"
         subtitle="Expert tutors for core subjects, coding and languages — plus SAT and AP test prep."
       />
-      <RevealGroup as="ul" className="mt-10 grid grid-cols-2 gap-x-3 gap-y-5 sm:gap-x-5 md:grid-cols-4" stagger={0.06}>
+      <RevealGroup as="ul" className="mt-10 grid grid-cols-2 gap-x-3 gap-y-5 sm:gap-x-5 md:grid-cols-3" stagger={0.06}>
         {SUBJECTS.map((s) => (
           <RevealItem as="li" key={s.name}>
             <button

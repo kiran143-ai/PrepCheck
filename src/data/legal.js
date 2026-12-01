@@ -98,7 +98,7 @@ export const LEGAL_PAGES = {
     subtitle: 'Your privacy is important to us. This policy explains how we collect, use, and protect your personal information.',
     updated: 'October 1, 2025',
     intro: [
-      'At PrepCheck Education Services (“PrepCheck,” “we,” “us,” or “our”), we are committed to protecting your privacy and ensuring the security of your personal information. This Privacy Policy describes how we collect, use, share, and protect information when you use our tutoring platform and services.',
+      'At PrepCheck Academy (“PrepCheck,” “we,” “us,” or “our”), we are committed to protecting your privacy and ensuring the security of your personal information. This Privacy Policy describes how we collect, use, share, and protect information when you use our tutoring platform and services.',
       'By using PrepCheck’s services, you agree to the collection and use of information in accordance with this policy. If you do not agree with our policies and practices, please do not use our services.',
     ],
     sections: [
@@ -257,8 +257,7 @@ export const LEGAL_PAGES = {
         ],
       },
     ],
-    // Registered address as given in the supplied policy text.
-    postal: ['PrepCheck Education Services', '1st Floor, Satguru Kripa, Mulund Colony,', 'Mulund West, Mumbai, 400082'],
+    postal: ['PrepCheck Academy', 'D wing, 109, Shram Saphalaya Bldg, Sheetal Nagar,', 'Mira Road East, Mumbai - 401107'],
   },
 
   // DRAFT — no Terms content was supplied. Replace with your approved terms before launch.

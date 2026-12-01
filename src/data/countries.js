@@ -1,4 +1,4 @@
-// Country tutoring pages: /tutoring/usa, /tutoring/australia, /tutoring/uk.
+// Country tutoring pages: /tutoring/usa, /tutoring/uk.
 // `accent` keys map to colour sets in CountryPage.jsx. `zones` drive the live clocks.
 
 export const COUNTRY_PAGES = {
@@ -12,7 +12,7 @@ export const COUNTRY_PAGES = {
     text: 'Certified American curriculum tutors available across all US time zones (EST, CST, MST, PST). Personalized learning aligned with state standards. 95% success rate.',
     primaryCta: 'Book Free Trial Session',
     secondaryCta: 'View All Subjects',
-    curriculum: 'Common Core',
+    curriculum: 'Common Core State Standards (US)',
     stats: [
       { value: 95, suffix: '%', label: 'Success Rate' },
       { text: '24/7', label: 'All US Timezones' },
@@ -80,53 +80,6 @@ export const COUNTRY_PAGES = {
     },
   },
 
-  australia: {
-    slug: 'australia',
-    name: 'Australia',
-    accent: 'green',
-    badge: 'Serving Students Across Australia',
-    title: 'Expert NAPLAN & Australian Curriculum Tutoring',
-    tracks: ['Years 3, 5, 7, 9', 'NAPLAN Preparation', 'Australian Curriculum'],
-    text: 'Certified Australian curriculum tutors. AEST/AWST time zones. 95% success rate.',
-    primaryCta: 'Book Free Trial',
-    secondaryCta: 'View Subjects',
-    curriculum: undefined, // NAPLAN isn't a booking-form option
-    stats: [
-      { value: 95, suffix: '%', label: 'Success' },
-      { text: 'AEST', label: 'Timezone' },
-      { value: 100, suffix: '+', label: 'Students' },
-      { value: 30, suffix: '+', label: 'Tutors' },
-    ],
-    zones: [
-      { label: 'Eastern', tz: 'Australia/Sydney', city: 'Sydney' },
-      { label: 'Central', tz: 'Australia/Adelaide', city: 'Adelaide' },
-      { label: 'Western', tz: 'Australia/Perth', city: 'Perth' },
-    ],
-    support: {
-      title: 'NAPLAN Preparation by Year Level',
-      text: 'Targeted practice for every NAPLAN domain, matched to your child’s year level.',
-      items: ['Year 3', 'Year 5', 'Year 7', 'Year 9'].map((y, i) => ({
-        icon: ['BookOpen', 'Target', 'TrendingUp', 'Award'][i],
-        title: `${y} NAPLAN`,
-        text: `Reading, writing, language conventions and numeracy practice for ${y} students.`,
-        tags: ['Reading', 'Writing', 'Language Conventions', 'Numeracy'],
-      })),
-    },
-    why: {
-      title: 'Why Australian Families Choose PrepCheck',
-      items: [
-        { icon: 'CircleCheck', title: 'NAPLAN Experts', text: 'Tutors specialized in NAPLAN test format and Australian Curriculum.' },
-        { icon: 'Users', title: 'Australian Certified', text: 'All tutors hold Australian teaching qualifications.' },
-        { icon: 'TrendingUp', title: 'Proven Results', text: 'Average NAPLAN band improvement: 2–3 levels in 3 months.' },
-      ],
-    },
-    cta: {
-      eyebrow: 'Free trial',
-      title: 'Ready for NAPLAN Success?',
-      text: 'Join Australian families who trust PrepCheck.',
-    },
-  },
-
   uk: {
     slug: 'uk',
     name: 'UK',
@@ -137,7 +90,7 @@ export const COUNTRY_PAGES = {
     text: 'Cambridge & Edexcel specialists. British curriculum experts. GMT/BST timezone. 95% success rate.',
     primaryCta: 'Book Free Trial',
     secondaryCta: 'View Subjects',
-    curriculum: 'IGCSE (UK)',
+    curriculum: 'GCSE / IGCSE (UK)',
     stats: [
       { value: 95, suffix: '%', label: 'Success' },
       { text: 'GMT', label: 'Timezone' },
@@ -171,4 +124,4 @@ export const COUNTRY_PAGES = {
   },
 }
 
-export const COUNTRY_ORDER = ['usa', 'australia', 'uk']
+export const COUNTRY_ORDER = ['usa', 'uk']
