@@ -6,7 +6,7 @@ import { img } from './images'
  * ⚠️  SAMPLE DATA. The profiles below are placeholders for design review only. They are
  * NOT real PrepCheck students or results. Replace them with genuine outcomes (names only
  * with the family's permission) and then set STUDENTS_ARE_SAMPLES to false.
- * While it is true, the section only renders in local development, never in a production build.
+ * While it is true, the section shows a "Sample profiles — replace before launch" notice.
  *
  * Add as many profiles as you like; the carousel adapts. Fields:
  *   name         Student name as approved, e.g. "Ananya R."

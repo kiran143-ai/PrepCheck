@@ -284,8 +284,7 @@ function Carousel({ students }) {
 /** "The Names Behind the Numbers": student achievements carousel. */
 export function StudentSuccessSection() {
   const reduce = useReducedMotion()
-  // Never publish placeholder achievements: sample data renders in local development only.
-  if (STUDENTS_ARE_SAMPLES && import.meta.env.PROD) return null
+  // While STUDENTS_ARE_SAMPLES is true the section shows a visible "sample profiles" notice.
   if (!STUDENTS.length) return null
 
   return (
