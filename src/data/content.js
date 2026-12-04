@@ -55,14 +55,88 @@ export const STATS = [
   { value: 4.9, decimals: 1, suffix: '/5', label: 'Satisfaction' },
 ]
 
-// Homepage subject cards. `formSubject` pre-fills the booking form (see SUBJECT_GROUPS in courses.js).
+// Homepage subject cards (stacked scroll cards). `formSubject` pre-fills the booking form
+// (see SUBJECT_GROUPS in courses.js). Detail icons map to lucide icons in SubjectsSection.
+const FORMAT = { icon: 'Video', label: 'Format', value: '1-on-1, live online' }
 export const SUBJECTS = [
-  { name: 'Mathematics', text: 'Algebra, geometry and exam-ready problem solving.', src: img['subject-mathematics'], formSubject: 'Mathematics' },
-  { name: 'Science', text: 'Physics, Chemistry and Biology — concepts, numericals and lab skills made simple.', src: img['subject-chemistry'], formSubject: 'Science' },
-  { name: 'English', text: 'Reading, writing and essay skills that score.', src: img['subject-english'], formSubject: 'English' },
-  { name: 'Coding & AI', text: 'Python, web, apps and AI projects kids are proud of.', src: img['subject-computer-science'], formSubject: 'Coding' },
-  { name: 'SAT & AP Prep', text: 'Score-boosting strategy and full-length mock tests.', src: img['session-3'], formSubject: 'SAT Preparation' },
-  { name: 'Languages', text: 'Hindi, Spanish, French and German, taught live one-on-one.', src: img['subject-history'], formSubject: 'Creative & Language Programs' },
+  {
+    name: 'Mathematics',
+    label: 'Core Subject',
+    text: 'Algebra, geometry and exam-ready problem solving.',
+    src: img['subject-mathematics'],
+    formSubject: 'Mathematics',
+    details: [
+      { icon: 'SquareRadical', label: 'Topics', value: 'Algebra 1, Algebra 2, Geometry' },
+      { icon: 'Trophy', label: 'Competitions', value: 'AMC 8/10/12, Math Kangaroo' },
+      { icon: 'BookOpen', label: 'Grades', value: '1–10 core support' },
+      FORMAT,
+    ],
+  },
+  {
+    name: 'Science',
+    label: 'Physics · Chemistry · Biology',
+    text: 'Physics, Chemistry and Biology — concepts, numericals and lab skills made simple.',
+    src: img['subject-chemistry'],
+    formSubject: 'Science',
+    details: [
+      { icon: 'FlaskConical', label: 'Subjects', value: 'Physics, Chemistry, Biology' },
+      { icon: 'Award', label: 'Advanced', value: 'AP Biology, Chemistry, Physics' },
+      { icon: 'BookOpen', label: 'Grades', value: '1–10 core support' },
+      FORMAT,
+    ],
+  },
+  {
+    name: 'English',
+    label: 'Language Arts',
+    text: 'Reading, writing and essay skills that score.',
+    src: img['subject-english'],
+    formSubject: 'English',
+    details: [
+      { icon: 'PenLine', label: 'Focus', value: 'Reading, writing & essays' },
+      { icon: 'Globe', label: 'Curricula', value: 'US, UK, IB, India' },
+      { icon: 'BookOpen', label: 'Grades', value: '1–10 core support' },
+      FORMAT,
+    ],
+  },
+  {
+    name: 'Coding & AI',
+    label: 'Skills & Technology',
+    text: 'Python, web, apps and AI projects kids are proud of.',
+    src: img['subject-computer-science'],
+    formSubject: 'Coding',
+    details: [
+      { icon: 'CodeXml', label: 'Languages', value: 'Python, Java, JavaScript, HTML' },
+      { icon: 'MonitorSmartphone', label: 'Projects', value: 'Web & app development, Scratch' },
+      { icon: 'Cpu', label: 'AI', value: 'AI apps, games, prompt engineering' },
+      FORMAT,
+    ],
+  },
+  {
+    name: 'SAT & AP Prep',
+    label: 'Test Prep',
+    text: 'Score-boosting strategy and full-length mock tests.',
+    src: img['session-3'],
+    formSubject: 'SAT Preparation',
+    details: [
+      { icon: 'Target', label: 'SAT', value: 'Math, Reading & Writing' },
+      { icon: 'Award', label: 'AP', value: '7 subjects, incl. Calculus & Physics' },
+      { icon: 'ClipboardCheck', label: 'Practice', value: 'Full-length mock tests' },
+      FORMAT,
+    ],
+  },
+  {
+    name: 'Languages',
+    label: 'World Languages',
+    text: 'Hindi, Spanish, French and German, taught live one-on-one.',
+    src: img['subject-history'],
+    formSubject: 'Creative & Language Programs',
+    details: [
+      { icon: 'Languages', label: 'Languages', value: 'Hindi, Spanish, French, German' },
+      { icon: 'Music', label: 'Creative', value: 'Music, 3D design, branding' },
+      { icon: 'MessagesSquare', label: 'Focus', value: 'Speaking & everyday confidence' },
+      FORMAT,
+    ],
+  },
 ]
 
 export const TUTORS = [

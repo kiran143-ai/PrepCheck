@@ -1,11 +1,12 @@
 import { CountrySection } from '../components/sections/CountrySection'
-import { CtaSection } from '../components/sections/CtaSection'
+import { ConsultationSection } from '../components/sections/ConsultationSection'
 import { FaqSection } from '../components/sections/FaqSection'
 import { Hero } from '../components/sections/Hero'
 import { MatchSection } from '../components/sections/MatchSection'
 import { SatSection } from '../components/sections/SatSection'
 import { SessionsSection } from '../components/sections/SessionsSection'
 import { StatsSection } from '../components/sections/StatsSection'
+import { StudentSuccessSection } from '../components/sections/StudentSuccessSection'
 import { SubjectsSection } from '../components/sections/SubjectsSection'
 import { TestimonialsSection } from '../components/sections/TestimonialsSection'
 import { TrustSection } from '../components/sections/TrustSection'
@@ -19,6 +20,7 @@ export default function HomePage() {
     <>
       <Hero />
       <TrustSection />
+      <StudentSuccessSection />
       <MatchSection />
       <SatSection />
       <StatsSection />
@@ -29,7 +31,7 @@ export default function HomePage() {
       <SessionsSection />
       <FaqSection />
       <CountrySection />
-      <CtaSection />
+      <ConsultationSection />
     </>
   )
 }

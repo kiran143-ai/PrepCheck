@@ -12,12 +12,17 @@ const jitter = (min, max) => min + Math.random() * (max - min)
  *
  * The final text is always laid out (untyped glyphs are transparent), so the
  * animation never reflows the page. Screen readers get the plain text.
+ *
+ * `accentFrom` (optional) colours glyphs from that index on in the brand colour, and
+ * `accentDecoration` is rendered inside that word (e.g. an underline) once typing ends.
  */
 export function GhostType({
   lines,
   suggestAt,
   startDelay = 350,
   typeSpeed = [38, 72],
+  accentFrom = Infinity,
+  accentDecoration = null,
   className = '',
 }) {
   const reduce = useReducedMotion()
@@ -74,7 +79,7 @@ export function GhostType({
   }, [])
 
   const charClass = (i) => {
-    if (i < typed) return 'text-ink'
+    if (i < typed) return i >= accentFrom ? 'text-brand' : 'text-ink'
     if (i < ghostEnd) return 'text-ink/22 animate-[ghost-pulse_1.6s_ease-in-out_infinite]'
     return 'text-transparent'
   }
@@ -114,7 +119,14 @@ export function GhostType({
           <span key={li} className="sm:block">
             {line.words.map((w, wi) => (
               <span key={wi}>
-                <span className="inline-block whitespace-nowrap">{w.chars.map(renderChar)}</span>
+                {w.chars[0]?.i === accentFrom ? (
+                  <span className="relative inline-block whitespace-nowrap">
+                    {w.chars.map(renderChar)}
+                    {!caret && accentDecoration}
+                  </span>
+                ) : (
+                  <span className="inline-block whitespace-nowrap">{w.chars.map(renderChar)}</span>
+                )}
                 {w.space && renderChar(w.space)}
               </span>
             ))}
