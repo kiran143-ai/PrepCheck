@@ -121,13 +121,13 @@ export function FaqSection() {
       <div className="grid gap-10 lg:grid-cols-[413px_1fr] lg:gap-14">
         <div className="flex flex-col justify-between gap-10">
           <Reveal>
-            <span className="inline-flex h-6 items-center rounded-full bg-brand-50 px-3 text-[12px] font-semibold text-brand">FAQs</span>
-            <h2 id="faq-title" className="heading-lg mt-4 text-[clamp(1.75rem,3.8vw,2.375rem)] leading-[1.12] text-ink">
+            <span className="eyebrow bg-white text-brand shadow-[0_8px_24px_-12px_rgb(30_45_140_/_0.4)] ring-1 ring-brand/10">FAQs</span>
+            <h2 id="faq-title" className="heading-section mt-4 text-ink">
               Frequently Asked
               <br />
-              Questions?
+              <span className="text-brand">Questions?</span>
             </h2>
-            <p className="mt-4 max-w-[360px] text-[15px] leading-[22px] text-muted">
+            <p className="subheading-section mt-3 max-w-[360px] text-muted">
               Find answers to common questions about our tutoring platform.
             </p>
           </Reveal>

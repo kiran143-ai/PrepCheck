@@ -64,35 +64,14 @@ export function ConsultationSection() {
       <div className="relative mx-auto grid max-w-[1280px] items-center gap-10 px-4 sm:px-5 lg:grid-cols-[1fr_minmax(0,480px)] lg:gap-8 xl:grid-cols-[minmax(0,1fr)_250px_480px] xl:gap-0">
         {/* copy */}
         <div className="text-center lg:text-left xl:pr-6">
-          <Reveal className="mx-auto flex w-fit items-center gap-2 rounded-full bg-white px-4 py-2 text-[13px] font-bold tracking-[0.06em] text-brand uppercase shadow-[0_8px_24px_-12px_rgb(30_45_140_/_0.4)] lg:mx-0">
+          <Reveal className="eyebrow bg-white text-brand shadow-[0_8px_24px_-12px_rgb(30_45_140_/_0.4)] ring-1 ring-brand/10 mx-auto w-fit lg:mx-0">
             <CalendarDays className="size-4" aria-hidden="true" />
             Book a Free Consultation
           </Reveal>
-          <Reveal as="h2" id="consult-title" delay={0.05} className="heading-xl relative mt-6 text-[clamp(2.2rem,4.6vw,3.6rem)] leading-[1.05] text-navy">
-            <svg viewBox="0 0 40 34" aria-hidden="true" className="absolute top-[-0.35em] left-[7.6em] hidden h-[0.55em] w-[0.65em] sm:block">
-              <g stroke="var(--color-sun)" strokeWidth="3.4" strokeLinecap="round">
-                <path d="M6 30l6-12" /><path d="M18 26l10-14" /><path d="M24 32l14-6" />
-              </g>
-            </svg>
-            Let’s Build Your Learning Journey{' '}
-            <span className="relative inline-block text-brand">
-              Together!
-              <svg viewBox="0 0 200 16" preserveAspectRatio="none" aria-hidden="true" className="absolute -bottom-2.5 left-[4%] h-3.5 w-[96%]">
-                <motion.path
-                  d="M3 11C60 4 130 3 197 7"
-                  fill="none"
-                  stroke="var(--color-sun)"
-                  strokeWidth="5"
-                  strokeLinecap="round"
-                  initial={{ pathLength: reduce ? 1 : 0 }}
-                  whileInView={{ pathLength: 1 }}
-                  viewport={{ once: true }}
-                  transition={{ duration: 0.9, delay: 0.4, ease: 'easeInOut' }}
-                />
-              </svg>
-            </span>
+          <Reveal as="h2" id="consult-title" delay={0.05} className="heading-section mt-4 text-ink">
+            Let’s Build Your Learning Journey <span className="text-brand">Together!</span>
           </Reveal>
-          <Reveal as="p" delay={0.1} className="mx-auto mt-6 max-w-[500px] text-[16px] leading-[26px] text-muted lg:mx-0">
+          <Reveal as="p" delay={0.1} className="subheading-section mx-auto mt-3 max-w-[500px] text-muted lg:mx-0">
             Get a personalised consultation with our academic experts to understand your goals, explore the right programs and
             create a roadmap for success.
           </Reveal>

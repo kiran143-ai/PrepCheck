@@ -43,10 +43,10 @@ export function VideoSection() {
           </button>
 
           <div className="absolute inset-x-0 bottom-0 p-6 sm:px-10 sm:pb-[50px]">
-            <h2 id="video-title" className="heading-lg max-w-[460px] text-[clamp(1.875rem,4vw,2.625rem)] leading-[1.13] text-white">
-              See What Our Sessions Look Like
+            <h2 id="video-title" className="heading-section max-w-[460px] text-white">
+              See What Our <span className="text-[#8fb4ff]">Sessions</span> Look Like
             </h2>
-            <p className="mt-4 text-[14px] text-white/90">
+            <p className="subheading-section mt-3 text-white/80">
               Interactive, engaging, and results-driven learning experiences.
             </p>
           </div>

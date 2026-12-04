@@ -1,17 +1,19 @@
 import { ArrowUpRight } from 'lucide-react'
 import { COUNTRIES } from '../../data/content'
 import { Link } from 'react-router-dom'
-import { RevealGroup, RevealItem } from '../ui/Reveal'
-import { SectionHeading } from '../ui/SectionHeading'
+import { Reveal, RevealGroup, RevealItem } from '../ui/Reveal'
 
 export function CountrySection() {
   return (
     <section aria-labelledby="country-title" className="container-site pt-20 lg:pt-[92px]">
-      <SectionHeading
-        id="country-title"
-        title="Tutoring by Country"
-        subtitle="Curriculum-aligned support for families across the USA and the UK."
-      />
+      <div className="text-center">
+        <Reveal as="h2" id="country-title" className="heading-section text-ink">
+          Tutoring <span className="text-brand">by Country</span>
+        </Reveal>
+        <Reveal as="p" delay={0.08} className="subheading-section mx-auto mt-3 max-w-[690px] text-muted">
+          Curriculum-aligned support for families across the USA and the UK.
+        </Reveal>
+      </div>
       <RevealGroup as="ul" className="mx-auto mt-10 grid max-w-[880px] gap-8 sm:grid-cols-2 md:gap-6 lg:gap-8" stagger={0.1}>
         {COUNTRIES.map((c) => (
           <RevealItem as="li" key={c.id} id={`country-${c.id}`} className="group scroll-mt-28">

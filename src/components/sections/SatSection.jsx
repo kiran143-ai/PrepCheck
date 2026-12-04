@@ -130,10 +130,10 @@ export function SatSection() {
     <section id="sat" aria-labelledby="sat-title" className="relative mt-16 overflow-hidden bg-[#f6f6f8] py-16 sm:mt-20 sm:py-20 lg:py-24">
       <div className="container-site">
         <div className="text-center">
-          <Reveal as="h2" id="sat-title" className="heading-lg mx-auto max-w-[680px] text-[clamp(2rem,4.6vw,3.5rem)] leading-[1.12] text-ink">
-            Get Ready for the SAT with Expert Guidance
+          <Reveal as="h2" id="sat-title" className="heading-section mx-auto max-w-[680px] text-ink">
+            Get Ready for the SAT with <span className="text-brand">Expert Guidance</span>
           </Reveal>
-          <Reveal as="p" delay={0.08} className="mx-auto mt-5 max-w-[540px] text-[15.5px] leading-[26px] text-muted sm:text-[17px]">
+          <Reveal as="p" delay={0.08} className="subheading-section mx-auto mt-3 max-w-[540px] text-muted">
             Score-boosting strategies, full-length practice tests and 1-on-1 coaching from tutors who scored in the top 1%
             — all built around your target score.
           </Reveal>

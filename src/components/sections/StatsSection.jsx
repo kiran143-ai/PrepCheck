@@ -195,7 +195,7 @@ export function StatsSection() {
 
           <div className="text-center">
             <motion.span
-              className="inline-flex items-center gap-2 rounded-full bg-white/[0.08] px-4 py-1.5 text-[12px] font-semibold tracking-[0.12em] text-[#a9c8ff] uppercase ring-1 ring-white/15 backdrop-blur"
+              className="eyebrow bg-white/10 text-[#b9d2ff] ring-1 ring-white/15 backdrop-blur"
               initial={{ opacity: 0, y: 12 }}
               animate={inView ? { opacity: 1, y: 0 } : undefined}
               transition={{ duration: 0.6, ease: EASE }}
@@ -206,11 +206,8 @@ export function StatsSection() {
               </span>
               Results that speak
             </motion.span>
-            <h2 id="stats-title" className="heading-lg mx-auto mt-5 max-w-[700px] text-[clamp(1.75rem,3.8vw,2.6rem)] leading-[1.18] text-white">
-              Remarkable Transformations in Every Child’s{' '}
-              <span className="bg-[linear-gradient(90deg,#6fb4ff,#b9dcff,#6fb4ff)] bg-[length:200%_auto] bg-clip-text text-transparent motion-safe:animate-[shine_6s_linear_infinite]">
-                Academic Journey
-              </span>
+            <h2 id="stats-title" className="heading-section mx-auto mt-4 max-w-[700px] text-white">
+              Remarkable Transformations in Every Child’s <span className="text-[#8fb4ff]">Academic Journey</span>
             </h2>
           </div>
 

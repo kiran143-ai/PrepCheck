@@ -73,6 +73,37 @@
   line-height: 1.1;
 }
 
+/* Section headings on the landing page (everything except the hero). */
+@utility heading-section {
+  font-weight: 800;
+  letter-spacing: -0.045em;
+  line-height: 1.15;
+  font-size: clamp(1.75rem, 3.8vw, 2.5rem);
+  text-wrap: balance;
+}
+
+@utility subheading-section {
+  font-size: 15px;
+  line-height: 25px;
+  @media (min-width: 640px) {
+    font-size: 16px;
+    line-height: 26px;
+  }
+}
+
+/* Small pill label shown above a section heading. Colours are set per background. */
+@utility eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  border-radius: 9999px;
+  padding: 0.4rem 1rem;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
 @keyframes shine {
   to { background-position: 200% center; }
 }

@@ -4,7 +4,7 @@ import { Link } from 'react-router-dom'
 import { CURRICULA } from '../../data/courses'
 import { img } from '../../data/images'
 import { useDemo } from '../DemoContext'
-import { Button } from '../ui/Button'
+import { BlueSpecularButton } from '../ui/SpecularButton'
 import { Counter } from '../ui/Counter'
 import { GhostType } from '../ui/GhostType'
 import { RisingLines } from '../ui/RisingLines'
@@ -161,9 +161,10 @@ export function Hero() {
           </motion.p>
 
           <motion.div {...fadeUp(0.7)} className="mt-8 flex flex-col items-center gap-3 sm:flex-row sm:justify-center lg:justify-start">
-            <Button arrow className="h-[50px] w-full px-7 text-[15.5px] sm:w-auto" onClick={() => openDemo()}>
+            <BlueSpecularButton className="h-[50px] w-full px-7 text-[15.5px] sm:w-auto" onClick={() => openDemo()}>
               Book a Free Consultation
-            </Button>
+              <ArrowRight className="size-4 transition-transform duration-300 group-hover:translate-x-1" aria-hidden="true" />
+            </BlueSpecularButton>
             <Link
               to="/courses"
               className="group inline-flex h-[50px] w-full items-center justify-center gap-2 rounded-full border-[1.5px] border-brand bg-white/80 px-7 text-[15.5px] font-semibold text-ink backdrop-blur transition-all duration-300 hover:-translate-y-0.5 hover:bg-white hover:text-brand sm:w-auto"

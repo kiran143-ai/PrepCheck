@@ -12,10 +12,10 @@ export function TutorsSection() {
     <section aria-labelledby="tutors-title" className="container-site pt-24 lg:pt-[143px]">
       <div className="flex flex-col gap-6 sm:flex-row sm:items-end sm:justify-between">
         <div className="max-w-[600px]">
-          <Reveal as="h2" id="tutors-title" className="heading-lg max-w-[520px] text-[clamp(1.75rem,3.8vw,2.375rem)] leading-[1] text-ink">
-            Our Tutors are Proficient and Reliable
+          <Reveal as="h2" id="tutors-title" className="heading-section max-w-[520px] text-ink">
+            Our Tutors are <span className="text-brand">Proficient and Reliable</span>
           </Reveal>
-          <Reveal as="p" delay={0.08} className="mt-3 text-[15px] leading-6 text-muted sm:text-[16px]">
+          <Reveal as="p" delay={0.08} className="subheading-section mt-3 text-muted">
             Excellent experience, top 5% selection and a verified grade boost — every tutor is proven to move results.
           </Reveal>
         </div>

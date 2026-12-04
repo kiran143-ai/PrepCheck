@@ -20,6 +20,7 @@ import { CURRICULA, SUBJECT_GROUPS, SUBJECT_OTHER } from '../data/courses'
 import { fakeSubmit, validateEmail } from '../hooks/useEmailForm'
 import { useDemo } from './DemoContext'
 import { Field, Select } from './ui/FormControls'
+import { BlueSpecularButton } from './ui/SpecularButton'
 import { inputCls } from '../lib/formStyles'
 
 const GRADES = ['Grade 1–3', 'Grade 4–6', 'Grade 7–8', 'Grade 9–10', 'Grade 11–12']
@@ -221,11 +222,7 @@ export function ConsultationForm() {
               </Field>
             </div>
 
-            <button
-              type="submit"
-              disabled={status === 'submitting'}
-              className="group mt-6 inline-flex h-14 w-full items-center justify-center gap-2.5 rounded-full bg-[linear-gradient(90deg,#2c41d6,#384fe9_45%,#4f6bff)] text-[16px] font-semibold text-white shadow-[0_18px_36px_-14px_rgb(56_79_233_/_0.75)] transition-all duration-300 hover:-translate-y-0.5 hover:shadow-[0_22px_44px_-14px_rgb(56_79_233_/_0.85)] active:translate-y-0 disabled:pointer-events-none disabled:opacity-75"
-            >
+            <BlueSpecularButton type="submit" disabled={status === 'submitting'} className="mt-6 h-14 w-full px-6 text-[16px]">
               {status === 'submitting' ? (
                 <>
                   <LoaderCircle className="size-5 animate-spin" aria-hidden="true" /> Booking your consultation…
@@ -237,7 +234,7 @@ export function ConsultationForm() {
                   <ArrowRight className="size-5 transition-transform duration-300 group-hover:translate-x-1" aria-hidden="true" />
                 </>
               )}
-            </button>
+            </BlueSpecularButton>
             <p className="mt-4 text-center text-[12.5px] leading-[18px] text-muted">
               <LockKeyhole className="mr-1.5 inline size-3.5 align-[-2px] text-navy" aria-hidden="true" />
               <span>

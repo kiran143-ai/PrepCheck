@@ -1,15 +1,17 @@
 import { SESSIONS } from '../../data/content'
-import { RevealGroup, RevealItem } from '../ui/Reveal'
-import { SectionHeading } from '../ui/SectionHeading'
+import { Reveal, RevealGroup, RevealItem } from '../ui/Reveal'
 
 export function SessionsSection() {
   return (
     <section aria-labelledby="sessions-title" className="container-site pt-14 lg:pt-10">
-      <SectionHeading
-        id="sessions-title"
-        title="Inside Our Learning Sessions"
-        subtitle="Live interactive sessions, personalized attention and a weekly schedule built around your child."
-      />
+      <div className="text-center">
+        <Reveal as="h2" id="sessions-title" className="heading-section text-ink">
+          Inside Our <span className="text-brand">Learning Sessions</span>
+        </Reveal>
+        <Reveal as="p" delay={0.08} className="subheading-section mx-auto mt-3 max-w-[690px] text-muted">
+          Live interactive sessions, personalized attention and a weekly schedule built around your child.
+        </Reveal>
+      </div>
       <RevealGroup as="ul" className="mt-8 grid items-center gap-5 sm:grid-cols-3 sm:gap-3 lg:gap-[21px]" stagger={0.12}>
         {SESSIONS.map((s, i) => {
           const featured = i === 1

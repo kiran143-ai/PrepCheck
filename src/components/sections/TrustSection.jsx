@@ -111,14 +111,13 @@ export function TrustSection() {
         </div>
 
         <div className="text-center">
-          <Reveal as="h2" id="trust-title" className="heading-lg text-[clamp(1.75rem,3.8vw,2.5rem)] text-ink">
+          <Reveal as="h2" id="trust-title" className="heading-section text-ink">
             Reasons to Trust <span className="text-brand">Our Tutors</span>
           </Reveal>
-          <Reveal as="p" delay={0.08} className="mx-auto mt-3 max-w-[690px] text-[15px] leading-6 text-muted sm:text-[16px]">
+          <Reveal as="p" delay={0.08} className="subheading-section mx-auto mt-3 max-w-[690px] text-muted">
             Every tutor is verified, carefully selected and matched to your child, so learning feels personal from the very
             first session.
           </Reveal>
-          <Reveal delay={0.14} className="mx-auto mt-5 h-[3px] w-16 rounded-full bg-brand" aria-hidden="true" />
         </div>
 
       </div>

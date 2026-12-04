@@ -46,13 +46,13 @@ export function TestimonialsSection() {
           className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_55%_55%_at_50%_0%,#22308f_0%,rgb(30_42_130_/_0.55)_40%,transparent_75%)]"
         />
         <div className="relative text-center">
-          <span className="inline-flex items-center gap-1.5 rounded-full border border-white/15 bg-white/5 px-3 py-1 text-[12px] font-medium text-white">
+          <span className="eyebrow bg-white/10 text-[#b9d2ff] ring-1 ring-white/15 backdrop-blur">
             <Star className="size-3.5 fill-[#fbbf24] text-[#fbbf24]" aria-hidden="true" /> Testimonials
           </span>
-          <h2 id="testimonials-title" className="heading-lg mx-auto mt-4 max-w-[520px] text-[clamp(1.75rem,3.8vw,2.375rem)] leading-[1.06] text-white">
-            Parents’ Feedback About Our Tutors
+          <h2 id="testimonials-title" className="heading-section mx-auto mt-4 max-w-[560px] text-white">
+            Parents’ Feedback About <span className="text-[#8fb4ff]">Our Tutors</span>
           </h2>
-          <p className="mx-auto mt-3 max-w-[480px] text-[14px] leading-5 text-white/70 sm:text-[15px]">
+          <p className="subheading-section mx-auto mt-3 max-w-[520px] text-white/80">
             Hear from parents who have witnessed remarkable transformations in their children’s academic journey.
           </p>
           <div className="mt-6 flex items-center justify-center">

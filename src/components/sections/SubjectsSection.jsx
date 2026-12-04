@@ -162,13 +162,12 @@ export function SubjectsSection() {
   return (
     <section id="courses" aria-labelledby="subjects-title" className="container-site pt-24 lg:pt-[137px]">
       <div className="text-center">
-        <Reveal as="h2" id="subjects-title" className="heading-lg text-[clamp(1.75rem,3.8vw,2.5rem)] text-ink">
+        <Reveal as="h2" id="subjects-title" className="heading-section text-ink">
           Get Help with All Your <span className="text-brand">School Subjects</span>
         </Reveal>
-        <Reveal as="p" delay={0.08} className="mx-auto mt-3 max-w-[690px] text-[15px] leading-6 text-muted sm:text-[16px]">
+        <Reveal as="p" delay={0.08} className="subheading-section mx-auto mt-3 max-w-[690px] text-muted">
           Expert tutors for core subjects, coding and languages — plus SAT and AP test prep.
         </Reveal>
-        <Reveal delay={0.14} className="mx-auto mt-5 h-[3px] w-16 rounded-full bg-brand" aria-hidden="true" />
       </div>
 
       <ul ref={list} className="relative mt-10 sm:mt-12">

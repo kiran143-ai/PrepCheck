@@ -283,7 +283,6 @@ function Carousel({ students }) {
 
 /** "The Names Behind the Numbers": student achievements carousel. */
 export function StudentSuccessSection() {
-  const reduce = useReducedMotion()
   // While STUDENTS_ARE_SAMPLES is true the section shows a visible "sample profiles" notice.
   if (!STUDENTS.length) return null
 
@@ -302,35 +301,14 @@ export function StudentSuccessSection() {
 
       <div className="container-site relative">
         <div className="text-center">
-          <Reveal className="mx-auto flex w-fit items-center gap-2 rounded-full bg-white px-4 py-2 text-[13.5px] font-bold text-brand shadow-[0_8px_24px_-12px_rgb(30_45_140_/_0.4)] ring-1 ring-brand/10">
+          <Reveal className="eyebrow bg-white text-brand shadow-[0_8px_24px_-12px_rgb(30_45_140_/_0.4)] ring-1 ring-brand/10 mx-auto w-fit">
             <Trophy className="size-4 text-[#f5a300]" aria-hidden="true" />
             Student Success
           </Reveal>
-          <Reveal as="h2" id="success-title" delay={0.05} className="heading-lg relative mt-5 inline-block text-[clamp(1.9rem,4.4vw,3rem)] text-navy">
-            The Names Behind the{' '}
-            <span className="relative inline-block text-brand">
-              Numbers
-              <svg viewBox="0 0 200 16" preserveAspectRatio="none" aria-hidden="true" className="absolute -bottom-2 left-0 h-3 w-full">
-                <motion.path
-                  d="M3 11C60 4 130 3 197 7"
-                  fill="none"
-                  stroke="var(--color-sun)"
-                  strokeWidth="5"
-                  strokeLinecap="round"
-                  initial={{ pathLength: reduce ? 1 : 0 }}
-                  whileInView={{ pathLength: 1 }}
-                  viewport={{ once: true }}
-                  transition={{ duration: 0.9, delay: 0.4, ease: 'easeInOut' }}
-                />
-              </svg>
-            </span>
-            <svg viewBox="0 0 40 34" aria-hidden="true" className="absolute -top-4 -right-9 hidden h-8 w-10 sm:block">
-              <g stroke="var(--color-sun)" strokeWidth="3.4" strokeLinecap="round">
-                <path d="M6 30l6-12" /><path d="M18 26l10-14" /><path d="M24 32l14-6" />
-              </g>
-            </svg>
+          <Reveal as="h2" id="success-title" delay={0.05} className="heading-section mt-4 text-ink">
+            The Names Behind the <span className="text-brand">Numbers</span>
           </Reveal>
-          <Reveal as="p" delay={0.1} className="mx-auto mt-5 max-w-[680px] text-[15px] leading-6 text-muted sm:text-[16.5px] sm:leading-[27px]">
+          <Reveal as="p" delay={0.1} className="subheading-section mx-auto mt-3 max-w-[680px] text-muted">
             Real PrepCheck students. Real achievements. From top test scores to prestigious university admits, see how our
             students turn their goals into reality.
           </Reveal>

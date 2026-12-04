@@ -41,10 +41,10 @@ export function MatchSection() {
         </div>
 
         <div>
-          <h2 id="match-title" className="heading-lg text-[clamp(1.75rem,3.8vw,2.375rem)] leading-[1] text-ink">
-            How We Match a Tutor with Your Child
+          <h2 id="match-title" className="heading-section text-ink">
+            How We Match a Tutor with <span className="text-brand">Your Child</span>
           </h2>
-          <p className="mt-4 text-[16px] leading-6 text-muted">
+          <p className="subheading-section mt-3 text-muted">
             We start by understanding your child’s learning style, goals and the subjects they find hardest. Our
             counselors then hand-pick a tutor who fits — and we keep checking in so you can watch the difference.
           </p>
