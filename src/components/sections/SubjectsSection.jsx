@@ -96,7 +96,7 @@ function StackCard({ s, i, n, scrollY, layout, reduce, onBook }) {
           decoding="async"
           draggable="false"
           className="absolute inset-0 size-full object-cover"
-          style={reduce ? undefined : { scale: imgScale }}
+          style={{ objectPosition: s.position ?? 'center', ...(reduce ? {} : { scale: imgScale }) }}
         />
         <div aria-hidden="true" className="absolute inset-0 bg-[linear-gradient(180deg,rgb(0_16_56_/_0.78)_0%,rgb(0_16_56_/_0.25)_38%,rgb(0_16_56_/_0.05)_60%,rgb(0_16_56_/_0.55)_100%)]" />
         <div aria-hidden="true" className="absolute inset-0 bg-[#001850]/15 mix-blend-multiply" />

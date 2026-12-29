@@ -73,7 +73,7 @@ export function ContactHero() {
 
         <PortraitVisual
           badges={BADGES}
-          src={img['tutor-1']}
+          src={img['tutor-woman-desk']}
           alt="Smiling PrepCheck team member ready to help"
           position="center 18%"
         />

@@ -64,6 +64,7 @@ export const SUBJECTS = [
     label: 'Core Subject',
     text: 'Algebra, geometry and exam-ready problem solving.',
     src: img['subject-mathematics'],
+    position: '72% 40%',
     formSubject: 'Mathematics',
     details: [
       { icon: 'SquareRadical', label: 'Topics', value: 'Algebra 1, Algebra 2, Geometry' },
@@ -76,7 +77,8 @@ export const SUBJECTS = [
     name: 'Science',
     label: 'Physics · Chemistry · Biology',
     text: 'Physics, Chemistry and Biology — concepts, numericals and lab skills made simple.',
-    src: img['subject-chemistry'],
+    src: img['subject-science'],
+    position: '55% 35%',
     formSubject: 'Science',
     details: [
       { icon: 'FlaskConical', label: 'Subjects', value: 'Physics, Chemistry, Biology' },
@@ -90,6 +92,7 @@ export const SUBJECTS = [
     label: 'Language Arts',
     text: 'Reading, writing and essay skills that score.',
     src: img['subject-english'],
+    position: '40% 45%',
     formSubject: 'English',
     details: [
       { icon: 'PenLine', label: 'Focus', value: 'Reading, writing & essays' },
@@ -102,7 +105,8 @@ export const SUBJECTS = [
     name: 'Coding & AI',
     label: 'Skills & Technology',
     text: 'Python, web, apps and AI projects kids are proud of.',
-    src: img['subject-computer-science'],
+    src: img['subject-coding'],
+    position: '50% 50%',
     formSubject: 'Coding',
     details: [
       { icon: 'CodeXml', label: 'Languages', value: 'Python, Java, JavaScript, HTML' },
@@ -115,7 +119,8 @@ export const SUBJECTS = [
     name: 'SAT & AP Prep',
     label: 'Test Prep',
     text: 'Score-boosting strategy and full-length mock tests.',
-    src: img['session-3'],
+    src: img['subject-sat-ap'],
+    position: '50% 45%',
     formSubject: 'SAT Preparation',
     details: [
       { icon: 'Target', label: 'SAT', value: 'Math, Reading & Writing' },
@@ -128,7 +133,8 @@ export const SUBJECTS = [
     name: 'Languages',
     label: 'World Languages',
     text: 'Hindi, Spanish, French and German, taught live one-on-one.',
-    src: img['subject-history'],
+    src: img['subject-languages'],
+    position: '50% 50%',
     formSubject: 'Creative & Language Programs',
     details: [
       { icon: 'Languages', label: 'Languages', value: 'Hindi, Spanish, French, German' },
@@ -140,10 +146,10 @@ export const SUBJECTS = [
 ]
 
 export const TUTORS = [
-  { name: 'Sarah Mitchell', role: 'English Tutor', src: img['tutor-1'] },
-  { name: 'Dr. Robert Hale', role: 'Mathematics Tutor', src: img['tutor-2'] },
-  { name: 'Daniel Brooks', role: 'Physics Tutor', src: img['tutor-3'] },
-  { name: 'James Carter', role: 'Chemistry Tutor', src: img['tutor-4'] },
+  { name: 'Sarah Mitchell', role: 'English Tutor', src: img['tutor-woman-glasses'], position: '50% 25%' },
+  { name: 'Dr. Robert Hale', role: 'Mathematics Tutor', src: img['tutor-man-glasses'], position: '50% 20%' },
+  { name: 'Daniel Brooks', role: 'Physics Tutor', src: img['tutor-man-smiling'], position: '50% 25%' },
+  { name: 'James Carter', role: 'Chemistry Tutor', src: img['tutor-man-bookstore'], position: '62% 22%' },
 ]
 
 export const TESTIMONIALS = [

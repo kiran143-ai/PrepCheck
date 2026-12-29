@@ -44,6 +44,7 @@ export function TutorsSection() {
                   decoding="async"
                   draggable="false"
                   className="aspect-[257/322] w-full object-cover transition-transform duration-700 ease-out group-hover:scale-105"
+                  style={t.position ? { objectPosition: t.position } : undefined}
                 />
               </div>
               <h3 className="mt-3 text-[16px] font-bold text-ink">{t.name}</h3>

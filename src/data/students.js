@@ -11,6 +11,7 @@ import { img } from './images'
  * Add as many profiles as you like; the carousel adapts. Fields:
  *   name         Student name as approved, e.g. "Ananya R."
  *   photo        Image URL (portrait, ideally ≥ 600px wide)
+ *   position     Optional CSS object-position for the crop, e.g. '50% 30%'
  *   score        Headline result, e.g. "SAT: 1560" or "AP: 5/5 (Math, CS)"
  *   university   Admitted-to university
  *   crest        { initials, color } — drawn monogram shown when no `logo` is given
@@ -23,7 +24,8 @@ export const STUDENTS_ARE_SAMPLES = true
 export const STUDENTS = [
   {
     name: 'Ananya R.',
-    photo: img['hero-girl-pink'],
+    photo: img['campus-student-red'],
+    position: '50% 35%',
     score: 'SAT: 1580',
     university: 'Cornell University',
     crest: { initials: 'CU', color: '#b31b1b' },
@@ -31,7 +33,8 @@ export const STUDENTS = [
   },
   {
     name: 'Ishaan M.',
-    photo: img['hero-boy-thumb'],
+    photo: img['student-boy-reading'],
+    position: '50% 18%',
     score: 'SAT: 1560',
     university: 'UC Berkeley',
     crest: { initials: 'UCB', color: '#003262' },
@@ -40,7 +43,8 @@ export const STUDENTS = [
   },
   {
     name: 'Riya S.',
-    photo: img['hero-center'],
+    photo: img['campus-student-yellow'],
+    position: '50% 30%',
     score: 'AP: 5/5 (Math, CS)',
     university: 'University of Toronto',
     crest: { initials: 'UofT', color: '#1e3765' },
@@ -48,7 +52,8 @@ export const STUDENTS = [
   },
   {
     name: 'Arjun K.',
-    photo: img['hero-boy-books'],
+    photo: img['student-boy-library'],
+    position: '50% 32%',
     score: 'SAT: 1540',
     university: 'Purdue University',
     crest: { initials: 'PU', color: '#8e6f3e' },

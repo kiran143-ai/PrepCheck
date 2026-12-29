@@ -52,7 +52,8 @@ function StudentCard({ s, active, compact }) {
           loading="lazy"
           decoding="async"
           draggable="false"
-          className="relative size-full object-cover object-top select-none"
+          className="relative size-full object-cover select-none"
+          style={{ objectPosition: s.position ?? '50% 20%' }}
         />
         {s.badge && (
           <span className="absolute top-3 right-3 inline-flex items-center gap-1.5 rounded-full bg-[#ffd54a] px-3 py-1.5 text-[12.5px] font-bold text-ink shadow-[0_8px_18px_-8px_rgb(180_120_0_/_0.7)]">

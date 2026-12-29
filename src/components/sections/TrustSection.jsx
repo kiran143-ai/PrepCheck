@@ -6,8 +6,8 @@ import { Reveal, RevealGroup, RevealItem } from '../ui/Reveal'
 
 // Per-card icon and visual, keyed by the reason's `icon` in TRUST_REASONS.
 const VISUALS = {
-  BadgeCheck: { icon: BadgeCheck, src: img['tutor-1'], position: '50% 20%' },
-  UserSearch: { icon: Users, src: img['tutor-3'], position: '50% 20%' },
+  BadgeCheck: { icon: BadgeCheck, src: img['tutor-woman-notebook'], position: '50% 25%' },
+  UserSearch: { icon: Users, src: img['tutor-man-reading'], position: '45% 20%' },
   SlidersHorizontal: { icon: MonitorPlay, src: img['session-1'], position: '40% 30%' },
   ShieldCheck: { icon: ShieldCheck, shield: true },
 }

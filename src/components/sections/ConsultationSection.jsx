@@ -36,7 +36,7 @@ function StudentBlob({ reduce }) {
             <path d={blob} transform="translate(-6 18) scale(0.96)" />
           </clipPath>
         </defs>
-        <image href={img['sat-coaching']} x="-30" y="0" width="370" height="470" preserveAspectRatio="xMidYMid slice" clipPath="url(#consult-photo)" />
+        <image href={img['student-girl-books']} x="-30" y="0" width="370" height="470" preserveAspectRatio="xMidYMid slice" clipPath="url(#consult-photo)" />
       </svg>
     </div>
   )

@@ -88,13 +88,13 @@ export function SatFeature() {
               transition={{ duration: 0.9, ease: EASE, delay: 0.15 }}
             >
               <img
-                src={img['hero-center']}
+                src={img['student-girl-backpack']}
                 alt="Smiling high-school student preparing for the SAT on her laptop"
                 width={340}
                 height={365}
                 loading="lazy"
                 decoding="async"
-                className="aspect-[340/380] w-full object-cover object-top"
+                className="aspect-[340/380] w-full object-cover object-[50%_30%]"
               />
             </motion.div>
 

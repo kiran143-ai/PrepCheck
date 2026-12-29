@@ -18,10 +18,10 @@ const TITLE_LINES = ['Exceptional Tutors', 'for Your Child’s', 'Journey to', '
 const ACCENT_FROM = TITLE_LINES.slice(0, -1).join(' ').length + 1
 
 const SLIDES = [
+  { src: img['student-girl-reading'], alt: 'Delighted student reading a book', caption: 'Personalised Learning', position: '50% 25%' },
   { src: img['session-1'], alt: 'Student smiling during a live online session with her tutor', caption: 'Live 1-on-1 Sessions', position: '50% 30%' },
-  { src: img['hero-center'], alt: 'Smiling student with headphones holding a laptop', caption: 'Learn from Anywhere', position: '50% 20%' },
-  { src: img['sat-coaching'], alt: 'Student in a live one-on-one online SAT coaching session', caption: 'SAT & AP Coaching', position: '50% 30%' },
-  { src: img['session-2'], alt: 'Tutor giving one-on-one guidance to a young student', caption: 'Personalised Attention', position: '50% 35%' },
+  { src: img['student-girl-backpack'], alt: 'Smiling student with a backpack holding her phone', caption: 'Learn from Anywhere', position: '50% 30%' },
+  { src: img['campus-study-group'], alt: 'Students reviewing practice papers together on campus', caption: 'Exam-Ready Confidence', position: '68% 40%' },
 ]
 
 const METRICS = [

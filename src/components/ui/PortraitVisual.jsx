@@ -31,7 +31,7 @@ function FloatBadge({ icon: Icon, label, cls, delay, bob, dur, reduce }) {
  */
 export function PortraitVisual({
   badges,
-  src = img['hero-center'],
+  src = img['student-girl-reading'],
   alt = 'Smiling student with headphones studying on a laptop',
   position = 'center',
 }) {
